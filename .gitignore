@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pdb
+*.pkl
+*.pyo
+.Python
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django secret keys and config
+*.env
+.env
+.env.*
+!.env.example
+
+# SQLite database (if used in development)
+db.sqlite3
+db.sqlite3-journal
+
+logs/
+*.log
+
+# ----------------------------------------
+# IDE / OS files
+# ----------------------------------------
+.DS_Store
+Thumbs.db
