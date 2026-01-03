@@ -45,6 +45,8 @@ INSTALLED_APPS = [
     'users',
     'cloudinary',
     'cloudinary_storage',
+    'employee',
+    'attendance'
 ]
 
 REST_FRAMEWORK = {
@@ -52,6 +54,7 @@ REST_FRAMEWORK = {
 		'rest_framework.authentication.TokenAuthentication',
 	)
 }
+
 
 AUTH_USER_MODEL = 'users.MyUser'
 

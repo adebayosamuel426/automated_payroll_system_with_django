@@ -32,3 +32,4 @@ class MyUser(EmailAbstractUser):
 
 
  objects = EmailUserManager()
+ 

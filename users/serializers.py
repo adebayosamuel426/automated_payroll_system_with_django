@@ -53,7 +53,7 @@ class UserSerializer(serializers.ModelSerializer):
 class UpdateUserSerializer(serializers.ModelSerializer):
     class Meta:
         model = MyUser
-        fields = ['first_name', 'email','last_name', 'role', 'image' ]
+        fields = ['first_name', 'first_name','email','last_name', 'role', 'image' ]
         read_only_fields= ['email', 'role']
 
 # class UpdateUserSerializer(serializers.ModelSerializer):

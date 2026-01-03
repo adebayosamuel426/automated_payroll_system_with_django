@@ -18,10 +18,13 @@ from django.contrib import admin
 from django.urls import path, include
 from users.views import CustomSignupView
 from authemail.views import SignupVerify
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/auth/', include('authemail.urls')),
     path('api/auth/signup/', CustomSignupView.as_view(), name='authemail_signup'),
     path('signup/verify/', SignupVerify.as_view(), name='authemail_verify'),
-    path('api/users/', include('users.urls'))
+    path('api/users/', include('users.urls')),
+    path('api/employee/', include('employee.urls')),
+    path('api/attendance/', include('attendance.urls'))
 ]

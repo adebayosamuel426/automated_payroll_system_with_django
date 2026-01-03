@@ -18,7 +18,7 @@ class UserViewSet(viewsets.ModelViewSet):
 
 
 class UpdateUserViewSet(viewsets.GenericViewSet):
-  queryset =MyUser.objects.all()
+  # queryset =MyUser.objects.all()
   serializer_class = UpdateUserSerializer
   permission_classes = [permissions.IsAuthenticated]
 
@@ -30,11 +30,11 @@ class UpdateUserViewSet(viewsets.GenericViewSet):
       serializer = self.get_serializer(user)
       return Response(serializer.data)
     
-    if request.method == "patch":
-      serializer = self.get_serializer(user, data=request.data, partial=True)
-      serializer.is_valid(raise_exception=True)
-      serializer.save()
-      return Response(serializer.data)
+    
+    serializer = self.get_serializer(user, data=request.data, partial=True)
+    serializer.is_valid(raise_exception=True)
+    serializer.save()
+    return Response(serializer.data)
 
 
 
